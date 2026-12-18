@@ -2,7 +2,7 @@
 
 - 本 repo 是 SocialRadar 的 Product git
 - 產品為跨社群平台巡邏分類推播機器人
-- 首個平台為 Threads，技術基礎見 `no1_product_initiation/no1_product_definition.md`
+- 首個平台為 Threads，監測目的見 `no1_product_initiation/no1_product_definition.md`
 
 ## 多層 git 結構
 
@@ -10,7 +10,7 @@
 - Spec git 位於 `no3_product_specs/no1_content_monitor/`
 - Impl git 位於 `no5_product_development/no1_content_monitor/`
 - Design、Quality、Release git 皆不建立，profile 為 app_basic
-- Module 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
